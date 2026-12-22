@@ -1,0 +1,13 @@
+#include <stdio.h>
+int main()
+{
+   float m,n,o,p,q,Total,Percentage;
+    printf("Ednter marks of 5 subjects in End Sem");
+    scanf("%f,%f,%f,%f,%f" ,&m,&n,&o,&p,&q);
+    Total=m+n+o+p+q;
+    Percentage=Total/5;
+    printf("Total marks: %f\n" ,Total);
+    printf("Percentage out of 100: %f\n" , Percentage);
+    return 0;
+
+}
