@@ -1,0 +1,16 @@
+#include <stdio.h>
+int main()
+{
+   float k,m,c,f,i;
+    printf("Enter distance in km");
+    scanf("%f" ,&k);
+    m=k*1000;
+    c=k*100000;
+    i=c/2.54;
+    f=i/12;
+    printf("Value in m: %f \n" ,m);
+printf("Value in cm: %f\n" ,c);
+printf("Value in feet:%f\n" ,f);
+printf("Value in inch: %f\n" ,i);
+return 0;
+}
